@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #111;
+  color: #f2ead9;
+  font-family: Arial,Helvetica,sans-serif;
+  overflow-x: hidden;
+}
+
+header {
+  position: fixed;
+  z-index: 10;
+  inset: 0 0 auto;
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 5vw;
+  background: linear-gradient(#000c,transparent);
+}
+
+header b {
+  letter-spacing: .2em;
+}
+
+.btn {
+  background: #c9973f;
+  color: #171106;
+  padding: 12px 20px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+.scene {
+  min-height: 105vh;
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: 110px 6vw;
+  overflow: hidden;
+}
+
+.scene img.bg {
+  position: absolute;
+  inset: -8% 0;
+  width: 100%;
+  height: 116%;
+  object-fit: cover;
+  filter: brightness(.55);
+}
+
+.panel {
+  position: relative;
+  max-width: 760px;
+  background: #111c;
+  border: 1px solid #c9973f66;
+  padding: 42px;
+  border-radius: 8px;
+  backdrop-filter: blur(6px);
+}
+
+.panel.left {
+  margin-right: auto;
+}
+
+.panel.right {
+  margin-left: auto;
+}
+
+h1,h2 {
+  font-family: Georgia,serif;
+  font-size: clamp(2.8rem,8vw,6.5rem);
+  line-height: .95;
+  margin: .15em 0;
+}
+
+.panel p {
+  font-size: 1.15rem;
+  line-height: 1.75;
+  color: #e4d7bd;
+}
+
+.step {
+  letter-spacing: .25em;
+  color: #c9973f;
+  font-weight: 800;
+}
+
+section {
+  padding: 95px 6vw;
+  background: #17130e;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px 70px;
+  margin-top: 42px;
+}
+
+.service {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid #4b3a22;
+  padding: 18px 0;
+}
+
+.service span {
+  color: #cbbb9b;
+}
+
+.service b {
+  color: #e9bd63;
+  white-space: nowrap;
+}
+
+.barbers {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 24px;
+}
+
+.barber img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 10px;
+  filter: grayscale(.25);
+}
+
+.barber p {
+  color: #cbbb9b;
+  line-height: 1.65;
+}
+
+.visit {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 24px;
+}
+
+.visit div {
+  border-top: 3px solid #c9973f;
+  padding-top: 18px;
+}
+
+footer {
+  padding: 32px 6vw;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  background: #0b0906;
+  color: #97876c;
+  font-size: .85rem;
+}
+
+@media (max-width:800px) {
+  .services,.barbers,.visit {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    padding: 28px;
+  }
+}
+
+.book-cta {
+  margin-top: 38px;
+}

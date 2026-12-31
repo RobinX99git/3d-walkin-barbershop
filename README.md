@@ -5,7 +5,7 @@ A concept website for a fictional Budapest barbershop. Scrolling walks you from 
 **Live:** https://robinx99git.github.io/3d-walkin-barbershop/
 
 ## Tech
-- Single `index.html`, no build step
+- `index.html` + `css/style.css` + `js/main.js`, no build step
 - GSAP + ScrollTrigger (CDN) for parallax walk-in scenes
 - Photography from Unsplash
 - Fully responsive
